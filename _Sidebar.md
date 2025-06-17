@@ -4,7 +4,7 @@
   * [聊天](prd-chat)
   * [绘图](prd-draw)
   * [知识库](prd-knowledge)
-  * [工作流](workflow/index)
+  * [工作流](wf-index)
   * [服务与工具（MCP）](prd-mcp)
 * [管理后台](%E7%AE%A1%E7%90%86%E5%90%8E%E5%8F%B0)
   * 仪表盘
