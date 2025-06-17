@@ -1,5 +1,5 @@
 
-![image](../image/wf_answer.png)
+![image](image/wf_answer.png)
 模型回复节点
 
 #### 作用

@@ -1,4 +1,4 @@
-![image](../image/wf_start1.png)
+![image](image/wf_start1.png)
 
 #### 作用
 * 用于接收用户的输入 

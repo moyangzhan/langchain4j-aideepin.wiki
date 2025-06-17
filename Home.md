@@ -9,7 +9,7 @@
   * [聊天](prd-chat)
   * [绘图](prd-draw)
   * [知识库](prd-knowledge)
-  * [工作流](workflow/index)
+  * [工作流](wf-index)
   * [服务与工具（MCP）](prd-mcp)
 * [管理后台](%E7%AE%A1%E7%90%86%E5%90%8E%E5%8F%B0)
   * 仪表盘
@@ -23,10 +23,10 @@
   * 额度配置
   * 限流策略
 ## 本地开发
-* [后端开发环境搭建](dev/backend-env)
-* [前端开发环境搭建](dev/frontend-env)
+* [后端开发环境搭建](backend-env)
+* [前端开发环境搭建](frontend-env)
 * 如何新增一个模型平台(模型供应商)
-* [如何给工作流新增节点](dev/workflow-new-node)
+* [如何给工作流新增节点](dev-workflow-new-node)
 ## 生产部署
 * [后端服务部署](%E5%90%8E%E7%AB%AF%E6%9C%8D%E5%8A%A1%E9%83%A8%E7%BD%B2)
 * [前端资源部署](%E5%89%8D%E7%AB%AF%E8%B5%84%E6%BA%90%E9%83%A8%E7%BD%B2)

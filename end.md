@@ -1,5 +1,5 @@
 
-![image](../image/wf_end.png)
+![image](image/wf_end.png)
 
 #### 作用
 * 用于结束流程

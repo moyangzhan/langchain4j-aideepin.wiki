@@ -1,5 +1,5 @@
 
-![image](../image/wf_document.png)
+![image](image/wf_document.png)
 
 #### 作用
 接收用户输入的文件，并解析出文本内容
