@@ -9,11 +9,11 @@
 
 ## 节点
 
-* [开始](start.md)
-* [结束](end.md)
-* [生成回答](answer.md)
-* [知识检索](knowledge.md)
-* [条件分支](switcher.md)
-* [内容分类](classifier.md)
-* [模板转换](template.md)
-* [文档提取](document.md)
+* [开始](start)
+* [结束](end)
+* [生成回答](answer)
+* [知识检索](knowledge)
+* [条件分支](switcher)
+* [内容分类](classifier)
+* [模板转换](template)
+* [文档提取](document)
